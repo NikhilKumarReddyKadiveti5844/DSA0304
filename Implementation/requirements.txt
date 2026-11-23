@@ -1,0 +1,13 @@
+streamlit>=1.38,<2.0
+pymupdf>=1.24,<2.0
+scikit-learn>=1.4,<2.0
+numpy>=1.26,<3.0
+rouge-score>=0.1.2,<1.0
+transformers>=4.44,<5.0
+torch>=2.2
+sentencepiece>=0.2
+# --- multi-source input (YouTube, web pages, Word/PowerPoint/Excel/EPUB, ...) ---
+requests>=2.31
+beautifulsoup4>=4.12
+youtube-transcript-api>=1.0.0
+pypdf>=4.0

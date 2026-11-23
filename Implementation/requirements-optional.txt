@@ -1,0 +1,7 @@
+-r requirements.txt
+# Text from images (OCR). Also install the Tesseract program: https://github.com/UB-Mannheim/tesseract/wiki
+pytesseract>=0.3.10
+pillow>=10.0
+# Speech-to-text for audio / video files (also needs ffmpeg installed)
+faster-whisper>=1.0
+yt-dlp>=2024.8.6
